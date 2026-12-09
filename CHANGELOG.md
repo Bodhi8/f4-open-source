@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 · 2026-12-09
+
+- First release on PyPI as `vector1-f4-core`, published by a trusted-publishing workflow.
 
 - Fixed synthetic knowledge-time leaks: bank accounts were observed before the carriers
   that used them, and the takeover account was visible 240 days before the takeover.
