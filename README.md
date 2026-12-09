@@ -10,7 +10,7 @@ synthetic portfolio generator, reference graph features and an expected-value
 calculator. It runs locally with Python 3.11 or later and has no required runtime
 dependencies, hosted services or telemetry.
 
-Version **0.1.0** is a research reference release. All examples and measurements
+Version **0.2.0** is a research reference release. All examples and measurements
 use synthetic data. There are no claims of validated client savings or production
 fraud-detection performance.
 
@@ -22,7 +22,7 @@ From a source checkout:
 python -m venv .venv
 # macOS/Linux: source .venv/bin/activate
 # Windows PowerShell: .venv\Scripts\Activate.ps1
-python -m pip install .
+python -m pip install vector1-f4-core
 f4 synth --output demo-data --seed 42
 f4 calculate --probability 0.10 --fee 100 --loss 1000 --catch-rate 0.8 --review-cost 10 --decline-cost 50
 ```
@@ -31,8 +31,8 @@ The calculator returns expected values of **âˆ’10 for fund, 60 for verify and âˆ
 for decline** under those supplied assumptions, plus the verification break-even
 probability. These are expected dollars per case, not observed savings.
 
-To install directly from GitHub instead:
-`python -m pip install "git+https://github.com/Bodhi8/f4-open-source"`.
+To install from a source checkout instead, run `python -m pip install .`; for the
+latest unreleased code, `python -m pip install "git+https://github.com/Bodhi8/f4-open-source"`.
 
 ### Same score, different answer
 
